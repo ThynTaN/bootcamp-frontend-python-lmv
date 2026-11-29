@@ -7,21 +7,25 @@
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <main>
-    <section class="photo">
-      <!-- <img src="images/image-product-desktop.jpg" width="200" alt=""> -->
+  <main class="product-card">
+
+    <!-- Columna izquierda: Imagen del producto -->
+    <section class="product-image">
+      <img src="images/image-product-desktop.jpg" width="200" alt="">
     </section>
     
-    <section>
-      <h2>Perfume</h2>
+    <!-- Columna derecha: Informacion y compra -->
+    <section class="product-info">
+      <p class="nombre">PERFUME</p>
       <h1>Gabrielle Essence Eau De Parfum</h1>
-      <p>A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.</p>
-      <div>
-        <span>$149.99</span>
-        <s>$169.99</s>
+      <p class="description">A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.</p>
+      
+      <div class="prece">
+        <span class="current-price">$149.99</span>
+        <span class="old-price">$169.99</span>
       </div>
 
-      <button>
+      <button class="cart-button">
         <img src="images/icon-cart.svg" alt="">Add to Cart
       </button>
     </section>
