@@ -20,9 +20,10 @@
             background-color: lightgoldenrodyellow;
 
             display: flex;
-            flex-direction: row;
+            flex-direction: row; /* Cambiamos e l eje a row */
             /* flex-direction: column; */
             gap: 5px;
+
             /* Alineacion horizontal */
             justify-content: start;
             justify-content: center;
@@ -49,8 +50,11 @@
             flex-direction: row;
 
             justify-content: space-between;
-            width: 100%;
             align-items: center;
+
+            border: 1px solid red;
+
+            width: 100%;
         }
         .menu   {
             display: flex;
@@ -60,7 +64,7 @@
 </head>
 <body>
     <header>
-        <h1>Hola Flex</h1>
+        <h1>Hola</h1>
         <nav class="menu">
             <a href="#inicio">Inicio</a>
             <a href="#cursos">cursos</a>
