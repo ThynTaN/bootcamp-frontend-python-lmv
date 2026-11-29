@@ -19,14 +19,33 @@
             padding: 10px; /*Espacio Interno*/
 
 
-            box-sizing: content-box; /* Por defecto */
-            box-sizing: border-box; /* Por defecto */
+            box-sizing: content-box; /* Por defecto, no lo incluye el padding, margin, border en el calculo de la caja*/
+            box-sizing: border-box; /*  */
         }
-        
+        .bloque {
+            background-color: lightblue;
+            display: block; /* Valor por defecto */
+        }
+        .enlinea    {
+            background-color: lightpink;
+            display: inline;
+        }
+        .enlinea-bloque {
+            background-color: lightgreen;
+            display: inline-block;
+        }
     </style>
 </head>
 <body>
     <div class="box">Soy una caja</div>
-    
+
+    <!-- Tipos de caja -->
+     <div class="bloque">BLOQUE</div>
+     <div class="enlinea">ENLINEA</div>
+     <div class="enlinea">ENLINEA</div>
+     <div class="enlinea">ENLINEA</div>
+     <div class="enlinea-bloque">ENLINEA Y BOQUE</div>
+     <div class="enlinea-bloque">ENLINEA Y BOQUE</div>
+
 </body>
 </html>
