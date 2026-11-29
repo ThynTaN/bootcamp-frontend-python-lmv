@@ -7,14 +7,34 @@
     <style>
         body {
             display: flex;
+            flex-direction: column;
+
             justify-content: center;
             align-items: center;
+            
             height: 100vh;
         }
         .contenedor {
             width: 300px;
             height: 300px;
             background-color: lightgoldenrodyellow;
+
+            display: flex;
+            flex-direction: row;
+            /* flex-direction: column; */
+            gap: 5px;
+            /* Alineacion horizontal */
+            justify-content: start;
+            justify-content: center;
+            justify-content: end;
+            justify-content: space-between;
+            justify-content: space-around;
+
+            /* alineacion vertical */
+            align-items: start;
+            align-items: center;
+            align-items: end;
+
         }
         .box    {
             width: 50px;
@@ -23,9 +43,30 @@
             text-align: center;
             padding: 5px;
         }
+
+        header  {
+            display: flex;
+            flex-direction: row;
+
+            justify-content: space-between;
+            width: 100%;
+            align-items: center;
+        }
+        .menu   {
+            display: flex;
+            gap: 10px;
+        }
     </style>
 </head>
 <body>
+    <header>
+        <h1>Hola Flex</h1>
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#cursos">cursos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
     <div class="contenedor">
         <div class="box">A</div>
         <div class="box">B</div>
