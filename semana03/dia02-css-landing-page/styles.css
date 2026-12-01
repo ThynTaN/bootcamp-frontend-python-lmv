@@ -169,6 +169,20 @@ h1  {
 
 }
 
+/* 
+TAMAÑOS DE PANTALLA SUGERIDOS:
+576px --> pantallas pequeñas (celulares)
+768px --> pantallas pequeñas (tablets ycelulares)
+992px --> pantallas mediana (Desktop)
+1280px -> pantallas grandes (Desktop, TVs)
+ */
+
+@media (min-width: 992px) {
+    .testimonials   {
+        flex-direction: row;
+    }
+}
+
 .testimonial    {
     /* border: 1px solid red; */
     padding: 2rem;
