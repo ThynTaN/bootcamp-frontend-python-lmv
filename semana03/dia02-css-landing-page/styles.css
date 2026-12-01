@@ -156,3 +156,20 @@ h1  {
 
 }
 /* TODO: Terminar la maquetacion con html y estilos a la seccin testimonials */
+
+.testimonials   {
+    border: 1px solid red;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    width: min(100% - 6rem, 1440px);
+    margin: 0 auto;
+
+}
+
+.testimonial    {
+    border: 1px solid red;
+    padding: 2rem;
+}
