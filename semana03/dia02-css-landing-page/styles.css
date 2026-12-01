@@ -120,11 +120,17 @@ h1  {
     /* border: 1px solid red; */
     display: flex;
     flex-direction: column;
-    /* align-items: stretch; */
+    align-items: stretch;
     gap: 3rem; /* 3 * 14px = 42px */
     margin: 0 auto;  
 
     margin-bottom: 4rem;
+}
+
+@media (min-width: 992px)   {
+    .collaboration  {
+        flex-direction: row;
+    }
 }
 
 .productive {
@@ -135,6 +141,12 @@ h1  {
 
 .productive__title  {
     font-family: "Raleway", sans-serif;
+}
+
+@media (min-width: 992px)   {
+    .productive__title  {
+        font-size: 4rem;
+    }
 }
 
 .productive__text   {
@@ -176,6 +188,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 992px --> pantallas mediana (Desktop)
 1280px -> pantallas grandes (Desktop, TVs)
  */
+ /* MEDIA QUERY: se aplica a dispositivos móviles, tablets o desktops */
 
 @media (min-width: 992px) {
     .testimonials   {
