@@ -2,6 +2,7 @@
 /*  GENERALES */
 
 * {
+    /* Reseteador de estilos */
     box-sizing: border-box;
     margin: 0;
 }
@@ -23,11 +24,12 @@ a {
     text-decoration: none;
     color: inherit;
 }
+/* px, %, VM,  em, rem */
 
-/* UTILITARIO */
+/* UTILS */
 
 .hidden {
-    display: none;
+    display: none; /* ocualta el texto */
 }
 
 .wrapper {
@@ -40,4 +42,9 @@ a {
 
 .header {
     border: 1px solid red;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 1rem;
+    border-bottom: 1px solid hsl(220, 14%,75%);
 }
+
