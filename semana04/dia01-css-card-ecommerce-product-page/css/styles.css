@@ -93,7 +93,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 }
 
 .gallery {
-    /* border: 1px solid blue; */
+    border: 1px solid blue;
     display: flex;
     flex-direction: column;
     gap: 2rem;
@@ -128,4 +128,35 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 
 .gallery__photo--active img {
     opacity: 0.5;
+}
+
+/* PRODUCBTO SECTION */
+/* TODO: Terminar la seecion de producto con css */
+
+.product {
+    border: 1px solid red;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 0;
+}
+
+.product__subtitle {
+    font-size: 1rem;
+    text-transform: uppercase;
+    color: hsl(219, 9%,45%);
+    letter-spacing: .1rem;
+
+}
+
+.product__title {
+    font-size: 3rem;
+    color: hsl(220, 13%,13%);
+    line-height: 1;
+}
+
+.gallery__description {
+    color: hsl(219, 9%,45%);
+    line-height: 1.5;
+    margin-top: 1rem;
 }
