@@ -193,6 +193,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 @media (min-width: 992px) {
     .product__price {
         flex-direction: column;
+        justify-content: start;
     }
 }
 
