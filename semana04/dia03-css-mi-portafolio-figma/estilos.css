@@ -112,6 +112,16 @@ a {
     padding: 4rem;
 }
 
+.hero--bg {
+    /* background-color: red; */
+
+    background-image: url(images/bg.svg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: contain;
+
+}
+
 .hero__grettimg {
     font-size: 2rem;
     font-weight: var(--primary-color-gold);
@@ -138,7 +148,7 @@ a {
 }
 
 .stack {
-    border: 1px solid red;
+    /* border: 1px solid red; */
     display: grid;
     /* grid-template-columns: 100px 100px 100px; */
     grid-template-columns: 1fr 1fr; /* fr = Fraccion de espacio*/
@@ -148,6 +158,26 @@ a {
 
 @media (min-width:992px) {
     .stack {
+        /* grid-template-columns: repeat(3, 1fr); */
         grid-template-columns: repeat(6, 1fr);
     }
+}
+
+.stack__wrapper {
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.stack__box {
+    width: 7rem; /* 7rem <> 112px / 16px */
+    height: 7rem;
+
+    background-color: var(--primary-color-blue2);
+    border-radius: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
