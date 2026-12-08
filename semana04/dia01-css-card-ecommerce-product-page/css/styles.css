@@ -84,6 +84,8 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 
 }
 
+/* PRODUCT DETAIL */
+
 .product-detail {
     /* border: 1px solid red; */
     display: flex;
@@ -96,6 +98,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
     /* Estos estilos se aplican para teblets, desktops + */
     .product-detail {
         flex-direction: row;
+        gap: 5rem;
         padding: 4rem;
     }
 } 
@@ -193,7 +196,7 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 @media (min-width: 992px) {
     .product__price {
         flex-direction: column;
-        justify-content: start;
+        align-items: start;
     }
 }
 
@@ -251,12 +254,18 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
 .cart__quantity input {
     height: 50px;
     border: 0;
-    width: 80px;
+    width: 100%;
     padding: 1rem;
     text-align: center;
     font-weight: 700;
     font-size: 1.2rem;
     background-color: hsl(223, 64%,98%);
+}
+
+@media (min-width: 922px) {
+    .cart__quantity input {
+        width: 80px;
+    }
 }
 
 .cart__quantity button:first-child {
@@ -279,4 +288,8 @@ TAMAÑOS DE PANTALLA SUGERIDOS:
     font-weight: 700;
     background-color: hsl(26, 100%,55%);
     border-radius: .6rem;
+    
+    padding: .7rem .2em ;
+    
 }
+
