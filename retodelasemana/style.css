@@ -43,7 +43,7 @@ a {
 }
 
 .container {
-    border: 1px solid red;
+    /* border: 1px solid red; */
     width: min(1110px, 88%);
     margin-inline: auto;
 }
@@ -63,18 +63,18 @@ a {
     transition: transform 0.2s ease;
 }
 
-/* .btn-primary::after {
+.btn-primary::after {
     content: "";
     position: absolute;
     inset: 0;
     background-color: rgba(255, 255, 255, 0.35);
     opacity: 0;
     transition: opacity 0.2s ease;
-} */
+}
 
-/* .btn-primary:hover::after {
+.btn-primary:hover::after {
     opacity: 1;
-} */
+}
 
 /* HEADER  */
 
@@ -94,7 +94,7 @@ a {
 }
 
 .nav {
-    border: 1px solid red;
+    /* border: 1px solid red; */
     display: flex;
     gap: 2rem;
     height: 80px;
@@ -137,8 +137,92 @@ a {
     padding: 0.25rem;
 }
 
+/* OVERLAY MENU MOVIL */
 .nav-overlay {
     display: none;
 }
 
 /* HERO */
+
+.hero {
+    position: relative;
+    background-color: var(--very-light-gray);
+    background-image: url(images/bg-intro-desktop.svg);
+    background-repeat: no-repeat;
+    background-position: calc(50% + 490px) -260px;
+    min-height: 656px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    align-items: center;
+}
+
+.hero-content {
+    /* border: 1px solid green; */
+    padding-block: 4rem;
+    z-index: 5;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.4rem, 4vw, 3.35rem);
+    font-weight: 300;
+    color: var(--dark-blue);
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+}
+
+.hero-content p {
+    font-size: 1.05rem;
+    margin-bottom: 2.25rem;
+    max-width: 44ch;
+}
+
+.hero-media {
+    /* border: 1px solid red; */
+    position: relative;
+    height: 656px;
+}
+
+.hero-mockups {
+    position: absolute;
+    top: -122px;
+    right: -255px;
+    max-width: none;
+    width: 767px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* FEATURES */
+
+/* .features {
+    position: relative;
+    z-index: 5;
+    background-color: var(--light-grayish-blue);
+    padding-block: 6.25rem;
+} */
+
+.section-intro {
+    max-width: 635px;
+    margin-bottom: 4.25px;
+}
+
+.section-intro h2,
+.article h2 {
+    font-size: clamp(1.95rem, 3vw, 2.4rem);
+    font-weight: 300;
+    color: var(--dark-blue);
+    line-height: 1.2;
+    margin-bottom: 1.25rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.85rem;
+}
+
