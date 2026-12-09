@@ -1,36 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reto de trabajo</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header wrapper">
-    <img src="images/logo-dark.svg" alt="Logo de la web">
-    <nav class="header__menu">
-      <a href="" class="header__menu--active">Home</a>
-      <a href="">About</a>
-      <a href="">Contact</a>
-      <a href="">Blog</a>
-      <a href="">Careers</a>
-    </nav>
-    <div class="header__button">
-      <button>Request Invite</button>
+    
+     <!-- HEADER / NAVEGACIÓN -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Digitalbank Home">
+        <img src="im" alt="">
+        <img src="images/logo-dark.svg" alt="Digitalbank" />
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#">Home</a>
+        <a href="#why">About</a>
+        <a href="#footer">Contact</a>
+        <a href="#articles">Blog</a>
+        <a href="#footer">Careers</a>
+      </nav>
+
+      <a href="#" class="btn-primary header-cta">Request Invite</a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <img src="images/icon-hamburger.svg" alt="" id="menu-icon" />
+      </button>
     </div>
   </header>
-  <main>
-    <section>
-      <h1>Next generation digital banking</h1>
-      <p>Take your financial life online, Your Digitalbank account will be a one-stop-shop for spending, saving, budgeting, investing, and much more.</p>
-      <button>Request invite</button>
-    </section>
-  </main>
-  
+
 </body>
 </html>
