@@ -160,3 +160,22 @@ console.log(Math.pow(3, 2)) // Exponente
 const valorA = 10
 const valorB = 3
 console.log(valorA % valorB)
+
+// Comparar: === y no ==
+// Para saber si dos valores son iguales, y siempre devuelve un boolean(false o tru)
+// === (Igualdad estricta): comparar el valor y el tipo de datos
+// == (Igualdad debil): convierte los tipos antesde comparar
+
+console.log(5 === 5) // true
+console.log(5 === "5") // false
+
+console.log(5 == 5) // true
+console.log(5 == "5") // true
+
+const cadena = "Jose"
+console.log(cadena === "Jose") // tru
+
+
+// Concanetacion (unir textos)
+
+
