@@ -18,4 +18,19 @@ console.log(arregloVacio)
 console.log(listaDeNumeros)
 console.log(listaDeVariables)
 
+// Acceder por poseción
+
+// Cada elemento en un array tiene una posecion(indice) que empieza en 0:
+
+const frutas = ["manzana", "pera", "uva"]
+
+console.log(frutas[0]) // manzana
+console.log(frutas[2]) // uva
+console.log(frutas[frutas.length -1]) // uva: el ultimo, sin importar el tamaño del arreglo
+console.log(frutas.at(-1)) // uva: at acepta poseciones negativas
+console.log(frutas.at(-2)) // pera
+console.log(frutas[999]) // undefined
+
+
+
 // Lectura de los elementos de un arreglo
