@@ -12,13 +12,14 @@ console.log('Hola JS.')
 
 const arregloVacio = []
 const listaDeNumeros = [25, 36, 89, -99, 15.88]
-const listaDeVariables = [1, 2, 3, 'Ruben', 'Vilca', 'Codigo', true, null, undefined]
+const listaDeValores = [1, 2, 3, 'Ruben', 'Vilca', 'Codigo', true, null, undefined, ['a', 'e', 'i', 'o', 'u']]
+
 
 console.log(arregloVacio)
 console.log(listaDeNumeros)
-console.log(listaDeVariables)
+console.log(listaDeValores)
 
-// Acceder por poseción
+// Lectura de los elementos de un arreglo: Acceder por poseción
 
 // Cada elemento en un array tiene una posecion(indice) que empieza en 0:
 
@@ -30,7 +31,81 @@ console.log(frutas[frutas.length -1]) // uva: el ultimo, sin importar el tamaño
 console.log(frutas.at(-1)) // uva: at acepta poseciones negativas
 console.log(frutas.at(-2)) // pera
 console.log(frutas[999]) // undefined
+console.log(listaDeValores[9][2]) // 1: arreglodentro de otro arreglo
 
+// Escritura en un arreglo
+listaDeValores[3] = 'Elisbaan'
+listaDeValores[7] = 2026
+console.log(listaDeValores)
 
+// Insertar nuevos elementos en un arregloal final (push)
 
-// Lectura de los elementos de un arreglo
+const listaDeNombres = ['Favio', 'Luis']
+
+console.log(listaDeNombres)
+
+listaDeNombres.push('Victor')
+listaDeNombres.push('Rodrigo')
+
+console.log(listaDeNombres)
+
+// remover elementos del final de un arreglo (pop)
+
+listaDeNombres.pop()
+listaDeNombres.pop()
+listaDeNombres.pop()
+
+console.log(listaDeNombres)
+
+// Insertar un elemento en una posecion determinada
+
+listaDeNombres.splice(0, 0, 'CÓDIGO')
+listaDeNombres.splice(1, 0, 'TECSUP')
+
+console.log(listaDeNombres)
+
+// Eliminar un elemento en un posecion determinada
+
+listaDeNombres.splice(1, 1)
+
+console.log(listaDeNombres)
+
+// OBTENER EL TAMAÑO DE NUESTRO ARRGLO
+
+console.log(listaDeNombres.length) // 2
+console.log(listaDeValores.length) // 10
+
+// TODO: Otras funciones - slice (Investiguen)
+
+// TODO: Ejercicios
+// 1. Eliminar números repetidos: Dado un array de números, crea un nuevo array que contenga únicamente los números que aparecen una sola vez. No modifiques el array original.
+const numerosPositivos = [5, 2, 8, 5, 3, 2, 9, 8, 1];
+// Resultado esperado: [3, 9, 1]
+
+// 2. Eliminar números negativos: Dado un array de números positivos, negativos y ceros, elimina todos los números negativos del mismo array utilizando splice().
+const numerosNegativos = [10, -5, 8, -2, 0, 15, -9, 4, -1];
+// Resultado esperado: [10, 8, 0, 15, 4]
+
+// 3. Encontrar el segundo mayor: Dado un array de números desordenados, encuentra el segundo número más grande sin ordenar el array. Si hay números repetidos, considera únicamente valores distintos.
+const numerosDesordenados = [12, 45, 7, 89, 23, 89, 34, 56];
+// Resultado esprado: 56
+
+// MÉTODOS DE ARREGLOS (INCLUDES, FILTER, MAP, SORT, FOREACH, REDUCE)
+
+// Método INCLUDES, nos indica si el valor que se pasa como parámetro se encuentra en el arreglo y siempre devuelve un boolean(true o false)
+
+const lenguajes = ['javascript', 'php', 'python', 'C', 'c++', 'java', 'python']
+
+console.log(lenguajes.includes('java')) // true: java
+console.log(lenguajes.includes('cobol')) // false: cobol
+
+// Método FILTER, nos ayuda a ubicar un elemento dentro de un arreglo usando una condición y devuelve un nuevo arreglo con lo que encontró.
+
+const resultado = lenguajes.filter(function(lenguaje){
+    // return lenguaje === 'java'
+    // return lenguaje === 'python'
+    return lenguaje.toLowerCase().includes('c')
+})
+
+console.log(resultado)
+
