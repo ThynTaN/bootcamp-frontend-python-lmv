@@ -60,7 +60,7 @@ const $subtotal = 199.90
 // const const = 999
 // const class = 999
 // const void = '999'
-const public ='ola'
+const public = 'ola'
 
 // 4. Si distingue mayusculas y minusculas
 const miedad = 90
@@ -118,3 +118,45 @@ console.log(z) // undefined
 //  5. null, intencionalmente esta vacio
 let miVariable = null
 console.log(miVariable)
+
+// 6. bigint, son numeros enteros de gran tamaño
+const numeroGrande = 12345678901234567890n
+console.log(numeroGrande)
+
+// 7. symbol, identificadores unicos
+const id = Symbol("id")
+const otroid = Symbol("id")
+
+console.log(id === otroid) // false
+
+// Cambiar el tipo de un dato
+
+const cantidad = "3"
+const precioUmitario = 20
+
+console.log(cantidad * precioUmitario) // 60 ???
+console.log(cantidad + precioUmitario) // 320 ???
+console.log(Number(cantidad) + Number(precioUmitario)) // 23
+console.log(Number(333))
+console.log(typeof Number(333))
+console.log(Number(42.5))
+console.log(Number(-42.5))
+console.log(Number("42 soles")) // NaN - Not a Number
+
+// Operadores matematicos
+
+console.log(1 + 3)
+console.log(6 - 5)
+console.log(2 * 8)
+console.log(2 / 8)
+console.log(10 / 2)
+console.log(7 % 2) // Residuo
+console.log(2 ** 2) // Exponente
+console.log(2 ** 4) // Exponente
+console.log(Math.pow(3, 2)) // Exponente
+
+// TODO: Ejercicio: Dadas las variables, a con valor 10 y b con valor 3. realiza una operacion que permite obtener el residuo de la division entre a y b. Luego muestra le resultado en consola.
+
+const valorA = 10
+const valorB = 3
+console.log(valorA % valorB)
