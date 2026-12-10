@@ -109,3 +109,70 @@ const resultado = lenguajes.filter(function(lenguaje){
 
 console.log(resultado)
 
+// Método MAP, evalua un arreglo, lo modifica y hay que pasarle una función. Nos devuelve un arreglo modificado. Siempre devuelve un nuevo arreglo.
+
+console.log(lenguajes)
+
+const nombreConTituloEspecial = lenguajes.map(function(lenguaje) {
+    // lógica para evaluar y modificar el arreglo
+    // return lenguaje
+    // return 'hola'
+    return '*' + lenguaje + '*'
+})
+
+console.log(nombreConTituloEspecial)
+
+// Método SORT, nos ayuda a ordenar un arreglo de elementos. Muta(cambia) el arreglo original. Usar toSorted() en lugar de sort como recomendación.
+
+// const ordenandoLenguajes = lenguajes.sort() // Sort muta(cambia) el arreglo original
+
+const ordenandoLenguajes = lenguajes.toSorted() // Sort muta(cambio) el arreglo original
+
+console.log(ordenandoLenguajes)
+console.log(lenguajes)
+
+// ⚠ CUIDADO con sort y los números
+const numeros = [10, 5, 80, 2, 30];
+
+numeros.sort()
+
+console.log(numeros) // [10, 5, 80, 2, 30] ???
+
+numeros.sort(function(a, b) {
+    // Si la resta es negativa a va antes que b
+    // Si la resta es positiva b va antes que a
+    // Si la resta da cero     mantiene su orden
+    // return a - b // Ordenamiento ascendente
+    return b - a // Ordenamiento descendente
+})
+
+console.log(numeros)
+
+// Método FOREACH, nos ayuda a recorrer un arreglo sin tener ningun retorno de datos
+
+for (let index = 0; index < 10; index++) {
+    console.log(index)
+}
+
+const miArreglo = []
+lenguajes.forEach(function(lenguaje){
+    console.log('#', lenguaje)
+    miArreglo.push('El mejor: ' + lenguaje)
+})
+
+console.log(miArreglo)
+
+// Método REDUCE, nos ayuda a acumular(sumar) los valores de un arreglo
+
+const numeros2 = [3, 40, 102, 7, 50] // 202
+
+// Con un FOR
+
+let sumatoria = 0 // Acumulador
+
+for (let i = 0; i < numeros.length; i++){
+    sumatoria = sumatoria + numeros2[i]
+}
+
+console.log(sumatoria)
+
