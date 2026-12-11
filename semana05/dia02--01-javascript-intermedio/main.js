@@ -188,4 +188,25 @@ console.log(sumatoriaConReduce) // 202
 
 // Un objeto  sirve para agregar datos relacionados en un solo lugar
 
-const miObjetoVacio
+const miObjetoVacio = {}
+
+console.log(miObjetoVacio)
+
+const persona = {
+    nombre: 'Miguel',
+    edad: 28,
+    esProgramador: true,
+    "mi color favorito": 'azul',
+    coloresFavoritos: ['rosado', 'rojo', 'verde']
+}
+
+// Leer campos (claves) de un objeto (notacion de punto y la de corchete)
+
+console.log(persona)
+console.log(persona.nombre) // Miguel
+console.log(persona.edad) // 28
+console.log(persona.esProgramador) // true
+console.log(persona.coloresFavoritos) // ['rosado', 'rojo', 'verde']
+console.log(persona.coloresFavoritos[2]) // verde
+console.log(persona["mi color favorito"]) // azul
+console.log(persona.estadoCivil) // undefined
