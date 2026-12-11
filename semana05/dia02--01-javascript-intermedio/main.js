@@ -231,3 +231,49 @@ persona['juegos favoritos'] = ['Crah Team Racing', 'mario', 'Minicraft', 'GTA 6'
 console.log(persona)
 
 console.log(persona.suma(5, 9)) // 14
+
+// Encadenar funciones
+
+// Podemos encadenar metodos de arreglos por que cada uno devuelve un arreglo (map, filter, reduce)
+
+const alumnos = [
+  { nombre: 'Ana', nota: 15 },
+  { nombre: 'Luis', nota: 9 },
+  { nombre: 'Carla', nota: 18 },
+]
+
+// Traer solo los nombres de los alumnos y que tengan la nota mayor o igual a 14
+
+const nombre = alumnos.map(function (alumno){
+    return alumno.nombre
+})
+
+console.log(nombre)
+
+const nombres = alumnos
+  .filter(function(alumno) {
+    return alumno.nota >= 14
+  })
+  .map(function (alumno) {
+    return alumno.nombre
+  })
+
+  console.log(nombres) // ['Ana', 'Carla']
+
+// TODO: Devuelve una lista con los nombres de los alumnos con nota de 11 o más, en el mismo orden.
+
+const alumnos2 = [
+  { nombre: "Ana", nota: 15 },
+  { nombre: "Luis", nota: 9 },
+];
+
+const nombres2 = alumnos2
+    .filter(function(alumno) {
+        return alumno.nota >=11
+    })
+    .map(function (alumno) {
+        return alumno.nombre
+    })
+
+ console.log(nombres2)
+
