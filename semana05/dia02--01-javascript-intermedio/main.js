@@ -176,3 +176,10 @@ for (let i = 0; i < numeros.length; i++){
 
 console.log(sumatoria)
 
+// Con reduce
+
+const sumatoriaConReduce = numeros2.reduce(function(Acumulador, valorActual) {
+    return Acumulador + valorActual
+}, 0)
+
+console.log(sumatoriaConReduce) // 202
