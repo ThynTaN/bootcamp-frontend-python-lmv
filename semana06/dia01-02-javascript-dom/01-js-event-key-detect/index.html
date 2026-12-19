@@ -38,9 +38,9 @@
         const caracter = document.getElementById('caracter')
 
         // Keydown, se desencadena cuando presionamos cualquier tecla
-        document.addEventListener('keydown', function() {
-             console.log('Presionaste una tecla')
-        })
+        document.addEventListener('keydown', function(event) {
+             console.log('Presionaste una tecla', event)
+        })   
         
         
         // console.log(tecla.textContent) // Lectura de propiedades
