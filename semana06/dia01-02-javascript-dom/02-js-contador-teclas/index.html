@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript + DOM : Contador de teclas precionadas </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            padding: 50px
+        }
+        .contenedor {
+            background: white;
+            padding: 30px 50px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 4px rgba(0, 0, 0, 1);
+        }
+        h1 {
+            color: #2563eb;
+        }
+        p {
+            font-size: 20px;
+        }
+
+        span {
+            color: #e63946;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Contador de teclas</h1>
+        <p>Presiona cualquier tecla de tu teclado</p>
+
+        <p>Total de teclas presionadas: <span id="contador">0</SPan></p>
+        <p>Última tecla presionada: <span id="ultimaTecla">Ninguna</span></p>
+
+        <button id="btnReiniciar">Reiniciar</button>
+
+    </div>
+    <script>
+        // 1. Variable para llevar la cuenta
+        let contador = 0;
+
+        // 2. Escuchar el evento 'Keydown' en toda la pagina
+        document.addEventListener('keydown', function(event) {
+            // Aumentar el contador en 1
+            
+            contador++;
+
+            // Obtener la tecla presionada (si es espacio, mostrar "Espacio"  en vez de vacio)
+            document.getElementById("contador").textContent = contador;
+
+            document.getElementById("ultimaTecla").textContent = event.key
+            // Actualizar el DOM sin recargar la pagina
+            spanContador.textContent = contador;
+            spanUltimatecla.textContent = ultimaTecla;
+        });
+
+        // Extra: Botón para reiniciar el contador
+        btnReiniciar.addEventListener('click', function(){
+            contador = 0;
+            spanContador.textContent = contador;
+            spanUltimatecla.textContent = '-';
+        });
+
+        /* TODO: Ejercicio - Contador de teclas presionadas
+        Crean una pagina web que cuente cua´ntas teclas ha presionado el usuario.
+        Cada vez que el usuario presione una tecla:
+        * El contador debe aumentar en 1.
+        * Debe mostrarse en pantalla la ultima tecla presionada.
+        * La información debe actualizarse sin recargar la pagina. */
+    </script>
+    
+</body>
+</html>
