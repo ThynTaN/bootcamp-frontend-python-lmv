@@ -20,3 +20,16 @@ localStorage.removeItem('color')
 // localStorage.clear()
 
 // Guardar objetos o arreglos
+
+// Importante: tenemos que convertirlos a cadenas de textos si los guardamos
+
+const user = { name: 'Ruben', age: 40 }
+
+// Guardar un objeto/array
+localStorage.setItem('user', user) // [object Object] ❓
+localStorage.setItem('user', JSON.stringify(user)) // {"name":"Ruben","age":40}🟩
+
+// Obtener o recuperar un objeto/array
+const user2 = localStorage.getItem('user')
+
+console.log(user2)
