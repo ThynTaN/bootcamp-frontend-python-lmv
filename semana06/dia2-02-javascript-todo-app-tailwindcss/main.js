@@ -3,7 +3,51 @@ const taskInput = document.querySelector('.task__input')
 const taskAdd = document.querySelector('.task__add')
 const taskList = document.querySelector('.task__list')
 
+// EVENTOS
+// ELEMENTOS.addeventListender(NOMBRE_EVENT, CALLBACK)
+
+taskAdd.addEventListener('click', function(event) {
+    // Se ejecutará cuando hagamos click en el boton 'Añadir tarea'
+    console.log('Click¡¡¡', taskInput.value)
+
+    // 01 - Añadir un elemento li al elemento de la clase task__list
+
+    const li = document.createElement('li')
+    // li.textContent = taskInput.value
+    // taskList.appendChild(li)
+    // taskInput.value = ''
+
+    // TODO: 02 - Añadir un checkbox al li
+
+    const checkbox = document.createElement('input')
+    // checkbox.type = 'checkbox'
+    checkbox.setAttribute('type', 'checkbox')
+    li.appendChild(checkbox) // Añadiendo el checkbox dentro del li
+
+    // TODO: 03 - Añadir el elemento span al elemento li con el texto de la caja taskInput
+    const span = document.createElement('span')
+    span.textContent = taskInput.value
+    li.appendChild(span) 
+
+    // TODO: 04 - Añadir el elemento button al elemento li
+    const button = document.createElement('button')
+    button.textContent = 'Borrar'
+    button.classList = 'border border-red-700 font-medium text-sm px-2 py-1 text-red-500 rounded-lg hover:text-white hover:bg-red-700 duration-300 cursor-pointer'
+    li.appendChild(button)
+    
+    // li.textContent = taskInput. value
+    taskList.appendChild(li)
+    taskInput.value = ''
+
+    // MANEJO DEL DOM: Formar de crear elementos dinámicamente con el DOM  de Javascript
+    // const button = document.createElement('button')
+    // console.log({ button })
+    // button.textContent = 'Hola soy un botón'
+    // document.body.appendChild(button)
+
+})
+
 // console.log(taskInput1)
-console.log(taskInput)
-console.log(taskAdd)
-console.log(taskList)
+// console.log(taskInput)
+// console.log(taskAdd)
+// console.log(taskList)
