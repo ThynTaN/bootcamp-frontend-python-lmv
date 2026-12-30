@@ -57,11 +57,14 @@ taskList.addEventListener('click', function(event) {
         target.parentElement.remove() // parentElement representa en este caso al li 
     }
     
-    
+    // TODO: 06 - Permitir que el checkbox complete la tarea tachando el texto
+    if (target.tagName === 'INPUT' && target.type === 'checkbox') {
+        // target.parentElement.style = 'color: red;'
+        target.classList.toggle('checked')
+    }
     
 }) 
 
-// TODO: 06 - Permitir que el checkbox complete la tarea tachando el texto
 
 
 // console.log(taskInput1)
